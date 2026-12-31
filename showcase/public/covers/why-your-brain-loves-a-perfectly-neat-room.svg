@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Life cover illustration for Why Your Brain Loves a Perfectly Neat Room">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A241E"/><stop offset="1" stop-color="#643F30"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#3A241E" stop-opacity="0"/><stop offset="1" stop-color="#3A241E" stop-opacity=".9"/></linearGradient>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#FBEFE2" opacity=".11"/></pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grain)"/>
+  
+  <circle cx="882.0903979787092" cy="260" r="250" fill="#F6D08A" opacity=".14"/>
+  <path d="M700 520 V280 a170 170 0 0 1 340 0 V520Z" fill="#3A241E" opacity=".55"/>
+  <path d="M730 520 V284 a140 140 0 0 1 280 0 V520Z" fill="#F3B07E" opacity=".85"/>
+  <circle cx="885" cy="340" r="74" fill="#F6D08A"/>
+  <path d="M730 430 C790 392 840 404 880 424 C930 394 985 400 1010 420 V520 H730Z" fill="#643F30" opacity=".8"/>
+  <rect x="0" y="520" width="1200" height="240" fill="#3A241E" opacity=".72"/>
+  <ellipse cx="495" cy="548" rx="255" ry="26" fill="#3A241E" opacity=".85"/>
+  <path d="M345 430 h260 v92 a46 46 0 0 1 -46 46 h-168 a46 46 0 0 1 -46 -46Z" fill="#FBEFE2"/>
+  <path d="M603 452 h42 a44 44 0 0 1 0 88 h-42" fill="none" stroke="#FBEFE2" stroke-width="20"/>
+  <ellipse cx="475" cy="430" rx="130" ry="20" fill="#F6D08A" opacity=".85"/>
+  <path d="M430 372 c-24 -34 22 -50 0 -86 c-20 -32 16 -44 4 -72" fill="none" stroke="#FBEFE2" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+  <path d="M500 372 c-24 -34 22 -50 0 -86 c-20 -32 16 -44 4 -72" fill="none" stroke="#FBEFE2" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+  <g transform="translate(80 556) rotate(-4)">
+    <path d="M0 40 C80 4 170 4 235 36 V134 C170 102 80 102 0 138Z" fill="#F3B07E" opacity=".92"/>
+    <path d="M235 36 C300 4 390 4 470 40 V138 C390 102 300 102 235 134Z" fill="#FBEFE2" opacity=".92"/>
+    <path d="M235 36 V134" stroke="#3A241E" stroke-width="8" opacity=".5"/>
+    <path d="M36 68 C92 46 160 46 204 62 M36 94 C92 72 160 72 204 88 M270 62 C314 46 382 46 438 68 M270 88 C314 72 382 72 438 94" fill="none" stroke="#3A241E" stroke-width="6" opacity=".35" stroke-linecap="round"/>
+  </g>
+  <path d="M200 158 Q203.96 176.04 222 180 Q203.96 183.96 200 202 Q196.04 183.96 178 180 Q196.04 176.04 200 158Z" fill="#F6D08A" opacity="0.9"/>
+  <path d="M1090 124 Q1092.88 137.12 1106 140 Q1092.88 142.88 1090 156 Q1087.12 142.88 1074 140 Q1087.12 137.12 1090 124Z" fill="#FBEFE2" opacity="0.6"/>
+  <circle cx="734" cy="340" r="2.0" fill="#FBEFE2" opacity="0.52"/><circle cx="881" cy="222" r="2.5" fill="#FBEFE2" opacity="0.57"/><circle cx="64" cy="70" r="2.2" fill="#FBEFE2" opacity="0.43"/><circle cx="251" cy="258" r="2.6" fill="#FBEFE2" opacity="0.58"/><circle cx="187" cy="429" r="3.6" fill="#FBEFE2" opacity="0.48"/><circle cx="643" cy="179" r="2.1" fill="#FBEFE2" opacity="0.29"/><circle cx="243" cy="306" r="3.5" fill="#FBEFE2" opacity="0.60"/><circle cx="263" cy="317" r="2.5" fill="#FBEFE2" opacity="0.27"/><circle cx="1038" cy="116" r="3.4" fill="#FBEFE2" opacity="0.73"/><circle cx="419" cy="478" r="3.6" fill="#FBEFE2" opacity="0.68"/><circle cx="367" cy="306" r="3.7" fill="#FBEFE2" opacity="0.42"/><circle cx="752" cy="408" r="2.2" fill="#FBEFE2" opacity="0.42"/><circle cx="136" cy="0" r="2.1" fill="#FBEFE2" opacity="0.29"/><circle cx="596" cy="91" r="2.7" fill="#FBEFE2" opacity="0.37"/>
+  <rect y="480" width="1200" height="280" fill="url(#fade)"/>
+  <g transform="translate(64 68)">
+    <circle cx="20" cy="20" r="20" fill="#F6D08A"/>
+    <path d="M29 13 A11 11 0 1 0 29 27" fill="none" stroke="#3A241E" stroke-width="5" stroke-linecap="round"/>
+    <text x="54" y="27" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="3.5" fill="#FBEFE2">CURIOREAD</text>
+  </g>
+  <text x="64" y="694" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#FBEFE2" letter-spacing="-.5">Life <path d="M0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0Z" fill="#F6D08A" opacity="1"/></text>
+  <g transform="translate(1064 660)">
+    <circle cx="56" cy="20" r="20" fill="none" stroke="#FBEFE2" stroke-width="2" opacity=".35"/>
+    <path d="M64 12 l-16 8 l16 8" fill="none" stroke="#F6D08A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

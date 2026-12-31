@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Science cover illustration for The Hidden Science Behind Why We Dream Every Night">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10243C"/><stop offset="1" stop-color="#1E3F5E"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#10243C" stop-opacity="0"/><stop offset="1" stop-color="#10243C" stop-opacity=".9"/></linearGradient>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#F4EBDD" opacity=".11"/></pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grain)"/>
+  
+  <circle cx="609" cy="240" r="1.8" fill="#F4EBDD" opacity="0.76"/><circle cx="160" cy="184" r="4.2" fill="#F4EBDD" opacity="0.59"/><circle cx="545" cy="43" r="3.7" fill="#F4EBDD" opacity="0.77"/><circle cx="1145" cy="37" r="3.5" fill="#F4EBDD" opacity="0.68"/><circle cx="9" cy="509" r="4.2" fill="#F4EBDD" opacity="0.50"/><circle cx="680" cy="99" r="3.4" fill="#F4EBDD" opacity="0.71"/><circle cx="324" cy="286" r="2.3" fill="#F4EBDD" opacity="0.62"/><circle cx="1002" cy="211" r="3.7" fill="#F4EBDD" opacity="0.36"/><circle cx="1196" cy="80" r="3.9" fill="#F4EBDD" opacity="0.52"/><circle cx="403" cy="44" r="2.9" fill="#F4EBDD" opacity="0.39"/><circle cx="613" cy="432" r="3.0" fill="#F4EBDD" opacity="0.42"/><circle cx="213" cy="164" r="2.9" fill="#F4EBDD" opacity="0.47"/><circle cx="774" cy="125" r="3.0" fill="#F4EBDD" opacity="0.28"/><circle cx="801" cy="436" r="4.0" fill="#F4EBDD" opacity="0.34"/><circle cx="368" cy="78" r="2.6" fill="#F4EBDD" opacity="0.28"/><circle cx="276" cy="410" r="1.5" fill="#F4EBDD" opacity="0.41"/><circle cx="857" cy="96" r="2.4" fill="#F4EBDD" opacity="0.42"/><circle cx="918" cy="476" r="3.3" fill="#F4EBDD" opacity="0.71"/><circle cx="1021" cy="469" r="3.4" fill="#F4EBDD" opacity="0.61"/><circle cx="998" cy="175" r="1.9" fill="#F4EBDD" opacity="0.29"/><circle cx="952" cy="423" r="1.7" fill="#F4EBDD" opacity="0.66"/><circle cx="42" cy="114" r="1.7" fill="#F4EBDD" opacity="0.31"/><circle cx="993" cy="376" r="2.0" fill="#F4EBDD" opacity="0.60"/><circle cx="735" cy="127" r="1.5" fill="#F4EBDD" opacity="0.39"/><circle cx="191" cy="185" r="3.3" fill="#F4EBDD" opacity="0.64"/><circle cx="960" cy="232" r="1.9" fill="#F4EBDD" opacity="0.29"/><circle cx="1002" cy="420" r="2.8" fill="#F4EBDD" opacity="0.50"/><circle cx="767" cy="202" r="1.5" fill="#F4EBDD" opacity="0.42"/><circle cx="795" cy="425" r="3.0" fill="#F4EBDD" opacity="0.78"/><circle cx="2" cy="285" r="2.6" fill="#F4EBDD" opacity="0.70"/><circle cx="398" cy="332" r="3.7" fill="#F4EBDD" opacity="0.79"/><circle cx="199" cy="199" r="3.7" fill="#F4EBDD" opacity="0.71"/><circle cx="1082" cy="159" r="4.6" fill="#F4EBDD" opacity="0.30"/><circle cx="1177" cy="202" r="3.0" fill="#F4EBDD" opacity="0.75"/>
+  <circle cx="839.7370169450236" cy="140" r="120" fill="#7CC4E3" opacity=".07"/>
+  <circle cx="220" cy="540" r="180" fill="#F4A23C" opacity=".06"/>
+  <g transform="translate(659.7370169450236 332.7724766162096) rotate(-15.548459953418217)">
+    <ellipse rx="300" ry="108" fill="none" stroke="#7CC4E3" stroke-width="7" opacity=".85"/>
+    <ellipse rx="300" ry="108" fill="none" stroke="#F4A23C" stroke-width="7" opacity=".8" transform="rotate(60)"/>
+    <ellipse rx="300" ry="108" fill="none" stroke="#F4EBDD" stroke-width="5" opacity=".35" transform="rotate(120)"/>
+    <circle r="52" fill="#F4A23C"/>
+    <circle r="52" fill="none" stroke="#F4EBDD" stroke-width="3" opacity=".35" transform="translate(-10 -10)"/>
+    <circle cx="300" r="19" fill="#F4EBDD"/>
+    <circle cx="-150" cy="196" r="15" fill="#F4A23C"/>
+    <circle cx="-150" cy="-196" r="13" fill="#7CC4E3"/>
+  </g>
+  <g stroke="#7CC4E3" stroke-width="4" opacity=".55" fill="none">
+    <path d="M110 470 h90 l40 -40 h70 l35 35 h95"/>
+    <circle cx="110" cy="470" r="9" fill="#F4A23C" stroke="none"/>
+    <circle cx="200" cy="430" r="7" fill="#7CC4E3" stroke="none"/>
+    <circle cx="440" cy="465" r="7" fill="#F4EBDD" stroke="none"/>
+    <path d="M960 470 h70 l38 -42 h82"/>
+    <circle cx="960" cy="470" r="9" fill="#F4A23C" stroke="none"/>
+    <circle cx="1070" cy="428" r="7" fill="#7CC4E3" stroke="none"/>
+  </g>
+  <path d="M310 148 Q313.96 166.04 332 170 Q313.96 173.96 310 192 Q306.04 173.96 288 170 Q306.04 166.04 310 148Z" fill="#F4A23C" opacity="0.9"/>
+  <path d="M1010 186 Q1012.52 197.48 1024 200 Q1012.52 202.52 1010 214 Q1007.48 202.52 996 200 Q1007.48 197.48 1010 186Z" fill="#F4EBDD" opacity="0.65"/>
+  <rect y="480" width="1200" height="280" fill="url(#fade)"/>
+  <g transform="translate(64 68)">
+    <circle cx="20" cy="20" r="20" fill="#F4A23C"/>
+    <path d="M29 13 A11 11 0 1 0 29 27" fill="none" stroke="#10243C" stroke-width="5" stroke-linecap="round"/>
+    <text x="54" y="27" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="3.5" fill="#F4EBDD">CURIOREAD</text>
+  </g>
+  <text x="64" y="694" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#F4EBDD" letter-spacing="-.5">Science <path d="M0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0Z" fill="#F4A23C" opacity="1"/></text>
+  <g transform="translate(1064 660)">
+    <circle cx="56" cy="20" r="20" fill="none" stroke="#F4EBDD" stroke-width="2" opacity=".35"/>
+    <path d="M64 12 l-16 8 l16 8" fill="none" stroke="#F4A23C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-12-31T00:48:54.029Z",
+  "done": 2,
+  "failures": [],
+  "counts": {
+    "science": 30,
+    "nature": 30,
+    "technology": 30,
+    "life": 30,
+    "art": 30,
+    "history": 30,
+    "philosophy": 30,
+    "psychology": 30,
+    "space": 30
+  }
+}

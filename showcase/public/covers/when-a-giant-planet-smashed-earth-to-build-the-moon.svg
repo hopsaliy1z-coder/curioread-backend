@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Space cover illustration for When a Giant Planet Smashed Earth to Build the Moon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1830"/><stop offset="1" stop-color="#1E3560"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#0D1830" stop-opacity="0"/><stop offset="1" stop-color="#0D1830" stop-opacity=".9"/></linearGradient>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#EEF3FF" opacity=".11"/></pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grain)"/>
+  
+  <circle cx="612" cy="295" r="4.4" fill="#EEF3FF" opacity="0.45"/><circle cx="660" cy="197" r="2.4" fill="#EEF3FF" opacity="0.27"/><circle cx="572" cy="177" r="3.9" fill="#EEF3FF" opacity="0.70"/><circle cx="133" cy="266" r="3.6" fill="#EEF3FF" opacity="0.31"/><circle cx="1125" cy="177" r="4.0" fill="#EEF3FF" opacity="0.44"/><circle cx="433" cy="39" r="2.5" fill="#EEF3FF" opacity="0.75"/><circle cx="215" cy="403" r="4.2" fill="#EEF3FF" opacity="0.64"/><circle cx="509" cy="116" r="2.9" fill="#EEF3FF" opacity="0.33"/><circle cx="716" cy="341" r="3.6" fill="#EEF3FF" opacity="0.55"/><circle cx="454" cy="208" r="1.4" fill="#EEF3FF" opacity="0.59"/><circle cx="610" cy="470" r="1.9" fill="#EEF3FF" opacity="0.31"/><circle cx="1031" cy="375" r="3.8" fill="#EEF3FF" opacity="0.45"/><circle cx="203" cy="146" r="3.8" fill="#EEF3FF" opacity="0.28"/><circle cx="256" cy="449" r="2.0" fill="#EEF3FF" opacity="0.71"/><circle cx="871" cy="83" r="2.3" fill="#EEF3FF" opacity="0.77"/><circle cx="606" cy="334" r="2.1" fill="#EEF3FF" opacity="0.34"/><circle cx="1035" cy="173" r="2.6" fill="#EEF3FF" opacity="0.57"/><circle cx="1030" cy="299" r="4.3" fill="#EEF3FF" opacity="0.66"/><circle cx="323" cy="493" r="1.9" fill="#EEF3FF" opacity="0.28"/><circle cx="310" cy="74" r="1.6" fill="#EEF3FF" opacity="0.47"/><circle cx="466" cy="468" r="2.1" fill="#EEF3FF" opacity="0.34"/><circle cx="233" cy="470" r="2.2" fill="#EEF3FF" opacity="0.53"/><circle cx="351" cy="134" r="4.2" fill="#EEF3FF" opacity="0.80"/><circle cx="745" cy="9" r="4.4" fill="#EEF3FF" opacity="0.75"/><circle cx="1009" cy="149" r="3.1" fill="#EEF3FF" opacity="0.30"/><circle cx="759" cy="4" r="4.4" fill="#EEF3FF" opacity="0.52"/><circle cx="106" cy="79" r="2.4" fill="#EEF3FF" opacity="0.49"/><circle cx="485" cy="149" r="3.8" fill="#EEF3FF" opacity="0.57"/><circle cx="128" cy="509" r="3.1" fill="#EEF3FF" opacity="0.70"/><circle cx="396" cy="109" r="2.1" fill="#EEF3FF" opacity="0.29"/><circle cx="676" cy="3" r="2.6" fill="#EEF3FF" opacity="0.63"/><circle cx="511" cy="316" r="1.6" fill="#EEF3FF" opacity="0.61"/><circle cx="1078" cy="25" r="4.1" fill="#EEF3FF" opacity="0.36"/><circle cx="482" cy="303" r="2.1" fill="#EEF3FF" opacity="0.62"/><circle cx="1076" cy="94" r="3.0" fill="#EEF3FF" opacity="0.79"/><circle cx="616" cy="84" r="3.9" fill="#EEF3FF" opacity="0.76"/><circle cx="322" cy="466" r="3.0" fill="#EEF3FF" opacity="0.76"/><circle cx="509" cy="102" r="4.5" fill="#EEF3FF" opacity="0.73"/><circle cx="834" cy="31" r="3.1" fill="#EEF3FF" opacity="0.77"/><circle cx="170" cy="409" r="3.4" fill="#EEF3FF" opacity="0.46"/><circle cx="1159" cy="89" r="4.5" fill="#EEF3FF" opacity="0.79"/><circle cx="736" cy="373" r="3.3" fill="#EEF3FF" opacity="0.56"/><circle cx="905" cy="465" r="3.9" fill="#EEF3FF" opacity="0.43"/><circle cx="377" cy="264" r="1.6" fill="#EEF3FF" opacity="0.75"/><circle cx="343" cy="110" r="1.4" fill="#EEF3FF" opacity="0.63"/><circle cx="945" cy="73" r="3.5" fill="#EEF3FF" opacity="0.72"/><circle cx="38" cy="69" r="4.5" fill="#EEF3FF" opacity="0.29"/><circle cx="681" cy="486" r="2.0" fill="#EEF3FF" opacity="0.76"/><circle cx="428" cy="414" r="4.2" fill="#EEF3FF" opacity="0.79"/><circle cx="22" cy="228" r="3.1" fill="#EEF3FF" opacity="0.80"/><circle cx="234" cy="134" r="4.6" fill="#EEF3FF" opacity="0.32"/><circle cx="363" cy="22" r="3.6" fill="#EEF3FF" opacity="0.25"/>
+  <circle cx="250" cy="180" r="140" fill="#8FB8F0" opacity=".08"/>
+  <circle cx="1020" cy="560" r="180" fill="#F4A23C" opacity=".07"/>
+  <g transform="translate(659.5338097026263 343.2640777380504) rotate(-10.865769736871947)">
+    <ellipse rx="330" ry="96" fill="none" stroke="#8FB8F0" stroke-width="10" opacity=".55"/>
+    <circle r="150" fill="#1E3560"/>
+    <clipPath id="planetClip"><circle r="150"/></clipPath>
+    <g clip-path="url(#planetClip)">
+      <path d="M-160 -70 C-90 -110 0 -90 60 -110 C130 -132 170 -100 170 -60 V-20 H-160Z" fill="#8FB8F0" opacity=".55"/>
+      <path d="M-160 30 C-80 0 0 20 70 0 C130 -18 170 10 170 40 V90 C100 120 -40 100 -160 120Z" fill="#2B4A7D"/>
+      <ellipse cx="20" cy="70" rx="70" ry="26" fill="#F4A23C" opacity=".85"/>
+      <circle cx="-70" cy="-60" r="22" fill="#F4A23C" opacity=".8"/>
+    </g>
+    <circle r="150" fill="none" stroke="#EEF3FF" stroke-width="4" opacity=".35"/>
+    <path d="M-330 0 A330 96 0 0 0 330 0" fill="none" stroke="#F4A23C" stroke-width="12" opacity=".8"/>
+    <circle cx="318" cy="-22" r="14" fill="#EEF3FF"/>
+  </g>
+  <g transform="translate(960 190) rotate(24)">
+    <path d="M0 -92 C28 -58 34 4 24 52 H-24 C-34 4 -28 -58 0 -92Z" fill="#EEF3FF"/>
+    <path d="M-24 52 L-42 96 H-12 L0 62 L12 96 H42 L24 52Z" fill="#F4A23C"/>
+    <circle cx="0" cy="-14" r="18" fill="#0D1830"/>
+    <circle cx="0" cy="-14" r="18" fill="none" stroke="#8FB8F0" stroke-width="5"/>
+    <path d="M-24 30 H24" stroke="#1E3560" stroke-width="7" opacity=".5"/>
+  </g>
+  <g transform="translate(230 540)">
+    <circle r="74" fill="#2B4A7D"/>
+    <circle cx="-22" cy="-18" r="16" fill="#0D1830" opacity=".45"/>
+    <circle cx="24" cy="16" r="24" fill="#0D1830" opacity=".35"/>
+    <circle r="74" fill="none" stroke="#EEF3FF" stroke-width="4" opacity=".35"/>
+  </g>
+  <path d="M330 126 Q334.32 145.68 354 150 Q334.32 154.32 330 174 Q325.68 154.32 306 150 Q325.68 145.68 330 126Z" fill="#F4A23C" opacity="0.95"/>
+  <path d="M1090 404 Q1092.88 417.12 1106 420 Q1092.88 422.88 1090 436 Q1087.12 422.88 1074 420 Q1087.12 417.12 1090 404Z" fill="#EEF3FF" opacity="0.7"/>
+  <path d="M150 317 Q152.34 327.66 163 330 Q152.34 332.34 150 343 Q147.66 332.34 137 330 Q147.66 327.66 150 317Z" fill="#8FB8F0" opacity="0.85"/>
+  <rect y="480" width="1200" height="280" fill="url(#fade)"/>
+  <g transform="translate(64 68)">
+    <circle cx="20" cy="20" r="20" fill="#F4A23C"/>
+    <path d="M29 13 A11 11 0 1 0 29 27" fill="none" stroke="#0D1830" stroke-width="5" stroke-linecap="round"/>
+    <text x="54" y="27" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="3.5" fill="#EEF3FF">CURIOREAD</text>
+  </g>
+  <text x="64" y="694" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#EEF3FF" letter-spacing="-.5">Space <path d="M0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0 Q0 0 0 0Z" fill="#F4A23C" opacity="1"/></text>
+  <g transform="translate(1064 660)">
+    <circle cx="56" cy="20" r="20" fill="none" stroke="#EEF3FF" stroke-width="2" opacity=".35"/>
+    <path d="M64 12 l-16 8 l16 8" fill="none" stroke="#F4A23C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

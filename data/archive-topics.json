@@ -1,0 +1,944 @@
+{
+  "science": [
+    {
+      "title": "The Voynich Manuscript: Decoding the World's Most Mysterious Book",
+      "angle": "An illustrated 15th-century codex written in an indecipherable script that has baffled the greatest cryptographers for centuries."
+    },
+    {
+      "title": "The Great Oxidation Event: How Tiny Microbes Changed Earth's Atmosphere",
+      "angle": "The story of how cyanobacteria released oxygen as a waste product, effectively terraforming our planet billions of years ago."
+    },
+    {
+      "title": "The Antikythera Mechanism: An Ancient Greek Computer from 100 BC",
+      "angle": "A bronze clockwork device recovered from a shipwreck that could predict astronomical positions and eclipses with terrifying accuracy."
+    },
+    {
+      "title": "Eratosthenes Measured the Earth with a Stick",
+      "angle": "How an ancient Greek librarian used shadows, a well, and simple geometry to estimate the size of the whole planet."
+    },
+    {
+      "title": "Why Tardigrades Are the Toughest Animals on the Planet",
+      "angle": "These microscopic 'water bears' can survive space radiation, boiling temperatures, and the vacuum of a vacuum, revealing the limits of life."
+    },
+    {
+      "title": "The Voyagers’ Golden Record: Humanity’s Message to the Stars",
+      "angle": "A look at the curated collection of sounds and images launched into deep space, intended to represent Earth to any potential alien civilization."
+    },
+    {
+      "title": "The Strange Physics of Supercooled Liquids and Instant Ice",
+      "angle": "The mesmerizing science of water that stays liquid below freezing temperatures until a tiny disturbance causes it to turn into ice instantly."
+    },
+    {
+      "title": "The Mpemba Effect: Why Hot Water Sometimes Freezes Before Cold",
+      "angle": "A counterintuitive thermodynamic phenomenon where hotter liquids can reach a frozen state faster than colder ones, still debated by modern physicists."
+    },
+    {
+      "title": "The Strange Case of the Bloop: Unmasking an Oceanic Mystery",
+      "angle": "An investigation into one of the loudest underwater sounds ever recorded, originally thought to be a sea monster but identified as glacial movement."
+    },
+    {
+      "title": "The Neural Plasticity of London Taxi Drivers",
+      "angle": "A groundbreaking study showing how the brains of taxi drivers physically change shape as they memorize the labyrinthine 'Knowledge' of London streets."
+    },
+    {
+      "title": "The Carrington Event: When a Solar Storm Froze Telegraphs",
+      "angle": "Relive the 1859 geomagnetic storm that caused telegraph lines to spark and aurorae to glow in the tropics, showing our vulnerability to the sun."
+    },
+    {
+      "title": "The Persistent Mystery of the Wow! Signal",
+      "angle": "Analyze the 1977 deep-space radio transmission that remains the strongest candidate for extraterrestrial contact, forcing us to define what we consider a message."
+    },
+    {
+      "title": "The Resilient Microbes Living Inside Earth’s Deepest Crust",
+      "angle": "Discover the 'deep biosphere' organisms that thrive miles beneath the surface, surviving on chemical energy alone without the need for sunlight."
+    },
+    {
+      "title": "The Bizarre Physics of Non-Newtonian Fluids Like Oobleck",
+      "angle": "Explain the science of substances that behave as both solids and liquids depending on force, a phenomenon used today in advanced protective body armor."
+    },
+    {
+      "title": "Why Ice Is Slippery",
+      "angle": "A thin, strange layer of water on frozen surfaces, and the physics that makes skating possible."
+    },
+    {
+      "title": "Why Soap Bubbles Shine with Rainbow Colours",
+      "angle": "Thin-film interference: how light bouncing off two surfaces paints a bubble with shifting colour."
+    },
+    {
+      "title": "Why Popcorn Pops",
+      "angle": "A sealed kernel, a little water, and a burst of steam: the surprising physics of a cinema snack."
+    },
+    {
+      "title": "Why Leaves Change Colour in Autumn",
+      "angle": "Chlorophyll fades and hidden pigments appear. The quiet chemistry behind a season of colour."
+    },
+    {
+      "title": "How a Thermos Keeps Drinks Hot",
+      "angle": "Vacuum, silver mirrors, and a clever design that blocks heat from moving anywhere."
+    },
+    {
+      "title": "The Strange Mystery of Ball Lightning",
+      "angle": "For centuries, people have reported glowing spheres in thunderstorms. Scientists still disagree about what they are."
+    },
+    {
+      "title": "Why the Ocean Is Salty",
+      "angle": "Rain, rocks, rivers, and millions of years: how the sea slowly collected its salt."
+    },
+    {
+      "title": "How a Compass Finds North",
+      "angle": "Earth as a giant magnet, and why the compass needle quietly drifts over time."
+    }
+  ],
+  "nature": [
+    {
+      "title": "The Immortal Jellyfish That Reverses Its Own Biological Aging",
+      "angle": "Turritopsis dohrnii can transform its cells back to their earliest stage, effectively resetting its life cycle. It explores the biological mystery of how one creature seemingly defies the inevitability of death."
+    },
+    {
+      "title": "The Great Migration of the Red Crabs on Christmas Island",
+      "angle": "Millions of crabs leave the forest floor every year to cross human roads and towns to reach the sea. This vivid event highlights the sheer scale of instinctual drive and human intervention in nature."
+    },
+    {
+      "title": "How Fennec Foxes Use Their Oversized Ears to Survive",
+      "angle": "Living in the blistering Sahara, these tiny foxes use their enormous ears as radiators to cool their blood. It’s a fascinating lesson in extreme evolutionary adaptation for desert living."
+    },
+    {
+      "title": "The Deep-Sea 'Boneyard' Where Whales Sustain Entire Ecosystems",
+      "angle": "When a whale dies and sinks to the seabed, it creates a 'whale fall,' providing enough food for deep-sea scavengers for decades. It reveals a hidden, dark-water cycle of nourishment."
+    },
+    {
+      "title": "The Secret Language of Elephant Seismic Communication",
+      "angle": "Elephants communicate over miles by stomping the ground, creating vibrations that others feel through their feet. This story investigates the hidden sensory world beneath our own footsteps."
+    },
+    {
+      "title": "The Volcanic Vines of Lanzarote: Growing Wine in Ash",
+      "angle": "In a landscape covered in volcanic gravel, farmers grow grapes in individual rock pits. It is a story of human ingenuity working with harsh, lunar-like volcanic terrain."
+    },
+    {
+      "title": "Why the Baobab Tree is Called the Tree of Life",
+      "angle": "The massive trunk of the Baobab can store thousands of liters of water, sustaining animals and humans during extreme droughts. This focuses on the tree’s role as a vital reservoir in arid savannas."
+    },
+    {
+      "title": "The Bird That Remembers Thousands of Hiding Places",
+      "angle": "The Clark's nutcracker hides seeds across a mountainside, then finds them again months later."
+    },
+    {
+      "title": "The Salt-Crusted Flamingos of Tanzania’s Lake Natron",
+      "angle": "Lake Natron is so caustic it can calcify creatures that land in its waters, yet flamingos thrive here. This highlights a bizarre paradox where a deadly environment serves as a perfect nursery."
+    },
+    {
+      "title": "The Tectonic Puzzle Behind the Giant’s Causeway",
+      "angle": "Over 40,000 interlocking basalt columns created by ancient cooling lava look like they were carved by hand. It explains the precise geological forces that create perfect, repeating geometric shapes in nature."
+    },
+    {
+      "title": "The Wandering Stones of Death Valley’s Racetrack Playa",
+      "angle": "Large boulders leave long trails in the desert floor as if they slid on their own. The story reveals the rare combination of ice, wind, and water that moves these heavy, silent travelers."
+    },
+    {
+      "title": "The Symbiotic Partnership Between Honeyguide Birds and Humans",
+      "angle": "In parts of Africa, wild birds lead humans to beehives; the humans crack them open and share the wax with the birds. It’s a rare, documented case of wild species cooperating with people to find food."
+    },
+    {
+      "title": "The Antarctic Icefish: The Only Vertebrate with Transparent Blood",
+      "angle": "Living in freezing waters, this fish lacks hemoglobin, which gives blood its red color, because oxygen dissolves better in cold water. It serves as a striking example of evolution pushing biology to the edge."
+    },
+    {
+      "title": "The Ancient Bristlecone Pine That Is Over 4,000 Years Old",
+      "angle": "Found in the White Mountains, these trees have lived since the time of the pyramids. The article examines how slow growth and harsh conditions allow these trees to outlive civilizations."
+    },
+    {
+      "title": "How Pitcher Plants Trap and Digest Their Unwary Prey",
+      "angle": "These deceptive plants act as sophisticated pitfall traps with slippery rims and digestive nectar. It details the predatory evolution of plants that turned the tables on the insect world."
+    },
+    {
+      "title": "The Bioluminescent Waves of the Mosquito Bay",
+      "angle": "The water in this Puerto Rican bay glows neon blue whenever disturbed by a kayak or fish. The topic explains the microscopic dinoflagellates that turn the ocean into a liquid starry night."
+    },
+    {
+      "title": "The Desert Beetle That Harvests Fog for Drinking Water",
+      "angle": "The Namib Desert beetle survives by using its bumpy back to collect moisture from morning fog, a feat of evolutionary engineering that now inspires human water-collection technology."
+    },
+    {
+      "title": "The Greenland Shark: A Creature That Lives for Four Centuries",
+      "angle": "Living in the freezing depths of the Arctic, these massive sharks can live to be 400 years old, meaning some individuals alive today were born before the invention of the steam engine."
+    },
+    {
+      "title": "The Underground Web of the Naked Mole-Rat Colony",
+      "angle": "Naked mole-rats defy the biological norms of aging and pain, living in complex subterranean societies that resemble the structure of insect colonies more than those of typical mammals."
+    },
+    {
+      "title": "The Strange History of the Oarfish and Its Tsunami Myths",
+      "angle": "Often called the 'doomsday fish' due to legends that its appearance signals an earthquake, this elusive, ribbon-like creature grows to massive lengths and rarely surfaces from the deep ocean."
+    },
+    {
+      "title": "How Gentoo Penguins Use Smooth Stones as Marriage Proposals",
+      "angle": "During nesting season, male Gentoo penguins embark on a serious search for the most perfect, smooth pebble to present to their chosen mate as a romantic offering."
+    },
+    {
+      "title": "The Mystery of the Singing Sands in Global Deserts",
+      "angle": "In certain dunes, the friction of cascading sand grains creates a low-frequency hum or 'song' that can be heard for miles, a phenomenon once attributed to desert spirits."
+    },
+    {
+      "title": "The Alpine Ibex and Their Defiance of Vertical Gravity",
+      "angle": "These mountain goats have evolved specialized, rubbery hooves that allow them to scale near-vertical dam walls to lick salt deposits, defying the limits of mammalian climbing."
+    },
+    {
+      "title": "The Arctic Tern: A Bird That Never Experiences Darkness",
+      "angle": "By migrating between the Arctic and the Antarctic, the Arctic Tern flies further than any other animal, ensuring it sees more daylight than any other living creature on Earth."
+    },
+    {
+      "title": "Why Octopuses Have Three Hearts and Blue Blood",
+      "angle": "Cuprum-based blood, two hearts that pump through the gills, and a body built for a very different life."
+    }
+  ],
+  "technology": [
+    {
+      "title": "The Victorian Transatlantic Cable: Laying the World's First Underwater Nerve",
+      "angle": "The sheer ambition of attempting to lay a fragile copper wire across the dark, crushing depths of the Atlantic Ocean in 1858 using steamships."
+    },
+    {
+      "title": "The Internet Archive and the Race to Save Deleted Pages",
+      "angle": "A digital library in San Francisco stores billions of web pages so that the internet's past does not vanish."
+    },
+    {
+      "title": "The Strange Voices of Cold War Numbers Stations",
+      "angle": "Unmarked radio broadcasts of numbers and music once sent secret messages to spies."
+    },
+    {
+      "title": "The Concrete That Heals Its Own Cracks",
+      "angle": "The discovery of a special bacteria mixed into building materials that produces limestone when exposed to water, effectively allowing bridges to repair themselves."
+    },
+    {
+      "title": "The Braille Typewriter: How Louis Braille Transformed Reading for Millions",
+      "angle": "A blind teenager in 19th-century France repurposed a military night-writing system to create a tactile code that would grant the blind literacy and independence."
+    },
+    {
+      "title": "The Hedy Lamarr Frequency Hopping Secret That Helped Win the War",
+      "angle": "A Hollywood film star and inventor who developed a frequency-hopping system to stop torpedoes from being jammed, laying the technical foundation for modern Wi-Fi."
+    },
+    {
+      "title": "The Long-Forgotten Mechanical Computers of the 19th Century",
+      "angle": "Charles Babbage’s 'Difference Engine,' a massive machine built from thousands of brass gears and cogs, designed to calculate complex math long before electricity."
+    },
+    {
+      "title": "The Night the Entire Power Grid of the Northeast Fainted",
+      "angle": "The 1965 blackout revealed how fragile the newly interconnected electrical grid was, turning a city of lights into a quiet, starry wilderness for one singular night."
+    },
+    {
+      "title": "The Race to Build the World's Most Precise Atomic Clock",
+      "angle": "Scientists at the edge of physics are creating clocks so accurate that they would not lose a single second even if they ran for the entire age of the universe."
+    },
+    {
+      "title": "The Unexpected Legacy of the QWERTY Keyboard Layout",
+      "angle": "Why our modern digital typing experience is still governed by the physical limitations of 19th-century typewriter keys jamming when typed too fast."
+    },
+    {
+      "title": "Vanguard 1: The Oldest Satellite Still in Orbit",
+      "angle": "A small metal sphere launched in 1958 is still circling Earth, a quiet relic of the space age."
+    },
+    {
+      "title": "The Human Computers Who Calculated the First Moon Landing",
+      "angle": "Before digital mainframes, NASA relied on teams of brilliant women who manually calculated the complex orbital mechanics required to put humans on the lunar surface."
+    },
+    {
+      "title": "The Seismoscope That Used Dragons to Detect Distant Earthquakes",
+      "angle": "In 132 AD, a Chinese inventor created a vessel where bronze dragons dropped metal balls into toads to signal the direction of tremors from hundreds of miles away."
+    },
+    {
+      "title": "The Great Stink and the Engineering Marvel That Saved London",
+      "angle": "When the smell of the Thames became unbearable in 1858, Joseph Bazalgette designed a massive, secret brick sewer network that modern London still relies on today."
+    },
+    {
+      "title": "The Stuxnet Worm: When Digital Code Became a Physical Weapon",
+      "angle": "A look at the first sophisticated piece of malware designed to physically destroy industrial machinery, marking the dawn of state-level cyber-kinetic warfare."
+    },
+    {
+      "title": "The Pneuma-Tubes: How New York Once Used Compressed Air to Send Mail",
+      "angle": "Before the internet, cities moved thousands of physical letters every hour through an elaborate, hidden underground network of pneumatic suction tubes."
+    },
+    {
+      "title": "The Jacquard Loom: How Punched Cards Invented the Concept of Software",
+      "angle": "Learn how a 19th-century textile machine that used binary-like patterns to weave complex patterns laid the conceptual foundation for all modern computer programming."
+    },
+    {
+      "title": "How Noise-Cancelling Headphones Work",
+      "angle": "A tiny microphone, a clever chip, and a wave that cancels its twin."
+    },
+    {
+      "title": "How a Microwave Oven Heats Food",
+      "angle": "Water molecules, invisible waves, and why some plates stay cool."
+    },
+    {
+      "title": "How QR Codes Work",
+      "angle": "Those little black squares hide a surprisingly clever system of patterns and error correction."
+    },
+    {
+      "title": "How Fibre Optics Carry the Internet as Light",
+      "angle": "Tiny glass threads, total internal reflection, and beams of light carrying messages across oceans."
+    },
+    {
+      "title": "Why Lithium-Ion Batteries Sometimes Catch Fire",
+      "angle": "Inside the chemistry of a rechargeable battery, and the safety puzzle engineers are still solving."
+    },
+    {
+      "title": "How Old Video Games Still Run on New Machines",
+      "angle": "Emulation: how a modern computer pretends to be the hardware of the past."
+    }
+  ],
+  "life": [
+    {
+      "title": "The Japanese Concept of Kintsugi: Repairing With Liquid Gold",
+      "angle": "Explores the philosophy of honoring broken objects by mending them with gold, turning scars into a beautiful part of an object’s history rather than something to hide."
+    },
+    {
+      "title": "Tsundoku: The Art of Buying Books You Never Read",
+      "angle": "Why many book lovers keep buying new books while old ones wait patiently on the shelf."
+    },
+    {
+      "title": "The Silent Language of Umami and the History of Deliciousness",
+      "angle": "Follows the scientific discovery of the fifth taste and how it redefined how humans perceive satisfaction and connection through the food we share."
+    },
+    {
+      "title": "The Ancient Roman Art of Memory Palaces and Mental Organization",
+      "angle": "Details the 'Method of Loci,' a technique used by ancient orators to memorize vast amounts of information by visualizing a familiar building in their minds."
+    },
+    {
+      "title": "The Forgotten Tradition of the 'Third Place' in Modern Cities",
+      "angle": "Explores the necessity of community spaces that are neither work nor home, and why losing these spots has a profound impact on social well-being."
+    },
+    {
+      "title": "The Intriguing Origin of the 'Table for One' Stigma",
+      "angle": "Traces how dining alone shifted from a social taboo to a celebrated form of modern independence and self-care."
+    },
+    {
+      "title": "The Hidden History of the First Public Parks and Democracy",
+      "angle": "Reveals how the invention of the urban park was a radical act intended to provide every citizen, regardless of status, with equal access to nature."
+    },
+    {
+      "title": "The Art of the Handwritten Letter in a Digital Age",
+      "angle": "A look at the deliberate, slower pace of correspondence and why the physicality of a letter creates a deeper bond than instant messaging."
+    },
+    {
+      "title": "The Strange Science of Why We Find Order So Satisfying",
+      "angle": "Explores the human psychological drive for symmetry and organization, and how tidying our physical space actually reduces our internal cognitive load."
+    },
+    {
+      "title": "The 'Green Silence' of Finland’s Famous Soundproof Libraries",
+      "angle": "How modern urban architects are using natural acoustic design to create spaces where silence is not just an absence of noise, but a tangible, restorative experience."
+    },
+    {
+      "title": "The Strange History of Why We Use Forks Instead of Fingers",
+      "angle": "For centuries, the fork was considered a scandalous, 'effeminate' tool in Europe; its rise reveals how social manners and cultural taboos shift surprisingly quickly."
+    },
+    {
+      "title": "Why Names Are Easy to Forget",
+      "angle": "What attention and memory research say about the moment a new name disappears."
+    },
+    {
+      "title": "The Quiet Power of a Routine",
+      "angle": "How small repeated rituals make busy days feel calmer and more manageable."
+    },
+    {
+      "title": "How to Listen Better",
+      "angle": "Everyday habits that help other people feel truly heard."
+    },
+    {
+      "title": "The Art of Small Talk",
+      "angle": "Why strangers talk about the weather, and how a tiny conversation can open a door."
+    },
+    {
+      "title": "Why We Love Making Lists",
+      "angle": "A list calms a busy mind and makes a plan feel real. Here is what happens when we put things in order."
+    },
+    {
+      "title": "The Power of Saying No",
+      "angle": "A small word that protects your time, your energy, and your friendships."
+    },
+    {
+      "title": "How to Keep a Friendship Alive",
+      "angle": "Research on connection: why small messages matter more than grand gestures."
+    },
+    {
+      "title": "Why We Feel Calmer Near Water",
+      "angle": "The science of 'blue space' and what a walk beside a river does to your mood."
+    },
+    {
+      "title": "The Value of Boredom",
+      "angle": "When the mind has nothing to do, it starts to wander, and sometimes it finds something wonderful."
+    },
+    {
+      "title": "The Comfort of a Familiar Meal",
+      "angle": "Food, memory, and why one taste can carry you straight back to childhood."
+    },
+    {
+      "title": "Why We Keep Things We Never Use",
+      "angle": "The quiet psychology of the clutter we hold on to, and how to let it go kindly."
+    },
+    {
+      "title": "The Joy of Getting Lost on Purpose",
+      "angle": "Why wandering without a map can wake up your attention and your curiosity."
+    }
+  ],
+  "art": [
+    {
+      "title": "The Glass Harmonicas That Drove Eighteenth-Century Musicians Mad",
+      "angle": "Benjamin Franklin’s invention used rotating glass bowls to create ethereal sound, but the lead-based paint and constant high-frequency vibration led to rumors of nervous exhaustion and 'musical madness'."
+    },
+    {
+      "title": "The Forbidden Blue: How Lapis Lazuli Defined Renaissance Art",
+      "angle": "Explore why the most brilliant blue paint was once more expensive than gold, requiring artists to source crushed semi-precious stones from a single remote valley in Afghanistan."
+    },
+    {
+      "title": "The Lost City of Robots: Automata of the Enlightenment",
+      "angle": "Long before modern computing, master clockmakers created incredibly complex mechanical figures that could write letters, play music, and even draw, mimicking human life with gears and springs."
+    },
+    {
+      "title": "The Short Life and Enduring Legacy of the Bauhaus School",
+      "angle": "A radical German art school that existed for only 14 years but successfully redesigned how the modern world builds chairs, lamps, houses, and everything in between."
+    },
+    {
+      "title": "The Victorian Obsession With Creating Hair Jewelry",
+      "angle": "A strange and intimate artistic trend where mourning families wove the actual hair of their loved ones into intricate, wearable art pieces like brooches and necklaces."
+    },
+    {
+      "title": "The Forgotten Soundscapes of Silent Movie Theaters",
+      "angle": "Before digital audio, theaters employed 'foley artists' who stood behind the screen, smashing glass and shaking metal sheets to perfectly match the action of silent films."
+    },
+    {
+      "title": "Why Every Great Cathedral Has a Hidden Labyrinth",
+      "angle": "These intricate stone puzzles embedded in church floors were not just for decoration, but served as 'pilgrimages for the feet' for those who couldn't travel to the Holy Land."
+    },
+    {
+      "title": "The Masterpieces That Were Saved by Being Hidden in Salt Mines",
+      "angle": "During WWII, thousands of the world's most precious paintings were stored in dark, damp underground caverns, creating a frantic race against decay and destruction."
+    },
+    {
+      "title": "The Artistic Revolution of the First Synthetic Pigments",
+      "angle": "When chemistry met art, the invention of vibrant, lab-created colors in the 1800s exploded onto the canvas, changing the visual brightness of modern society forever."
+    },
+    {
+      "title": "The Infinite Portraits of Giuseppe Arcimboldo’s Surreal Fruit Faces",
+      "angle": "In the 16th century, an Italian painter created human faces composed entirely of fruits, vegetables, and fish. It explores how optical illusions were used to challenge the rigid formality of royal portraits."
+    },
+    {
+      "title": "The Silent Language of Fans in Nineteenth-Century Ballrooms",
+      "angle": "Victorian-era ladies used intricate gestures with hand-held fans to convey secret messages to suitors. This examines how non-verbal communication became a sophisticated, hidden art form."
+    },
+    {
+      "title": "When Artists Painted with Mummies: The Strange History of Brown Pigment",
+      "angle": "For centuries, European painters used a pigment called 'Mummy Brown,' made from ground-up Egyptian remains. This uncovers the macabre intersection between tomb raiding and high art."
+    },
+    {
+      "title": "The Impossible Acoustics of the Whispering Gallery at St. Paul’s Cathedral",
+      "angle": "The unique circular architecture of this dome allows a whisper on one side to be heard clearly on the other. It looks at how master builders turned stone into an acoustic experiment."
+    },
+    {
+      "title": "The Forgotten Art of Creating Fragile Sugar Sculptures for Royal Banquets",
+      "angle": "Before modern desserts, royal chefs created monumental, edible sculptures made of spun sugar. It explores the ephemeral art form that existed solely to be consumed and destroyed."
+    },
+    {
+      "title": "Why the World’s Oldest Flutes Were Crafted from Vulture Bones",
+      "angle": "Archaeological discoveries in caves reveal that humans were making music tens of thousands of years ago using bird bones. This tracks the dawn of human musical expression."
+    },
+    {
+      "title": "The Cosmic Geometry of the Islamic World’s Intricate Tile Patterns",
+      "angle": "Medieval artisans created star-and-polygon patterns so mathematically perfect that they predate modern geometric discoveries. This shows how religion and geometry merged into visual art."
+    },
+    {
+      "title": "The Story of the Giant Sand Drawings of the Nazca Desert",
+      "angle": "Etched into the Peruvian desert, these massive figures are only fully visible from the sky. It examines the mystery of how an ancient culture created precision art without a modern aerial view."
+    },
+    {
+      "title": "Why Museums Put Some Paintings in the Dark",
+      "angle": "Light can destroy colour. Inside the careful science of caring for art."
+    },
+    {
+      "title": "The Art of the Book Cover",
+      "angle": "How a few square centimetres of design persuade us to pick up a book."
+    },
+    {
+      "title": "What Makes a Photograph Memorable",
+      "angle": "Light, timing, and framing: the quiet choices behind a picture that stays with us."
+    },
+    {
+      "title": "The Quiet World of Japanese Ink Painting",
+      "angle": "A brush, black ink, and white paper: how sumi-e captures a whole landscape in a few strokes."
+    },
+    {
+      "title": "How Stained Glass Tells a Story",
+      "angle": "Coloured glass, lead, and daylight: the medieval art form that turned churches into picture books."
+    }
+  ],
+  "history": [
+    {
+      "title": "The Ghost Fleet of Truk Lagoon: A Pacific Time Capsule",
+      "angle": "Explores the underwater wreckage of a massive Japanese naval base left perfectly preserved in a tropical lagoon since 1944."
+    },
+    {
+      "title": "The Great Emu War: Australia’s Most Unusual Military Campaign",
+      "angle": "A humorous yet historical look at the 1932 Australian government attempt to combat emus using soldiers armed with machine guns."
+    },
+    {
+      "title": "The Night the Stars Fell: The 1833 Leonid Meteor Storm",
+      "angle": "Recounts the celestial event that terrorized 19th-century America and single-handedly birthed the modern study of meteor astronomy."
+    },
+    {
+      "title": "The Man Who Sold the Eiffel Tower (Twice)",
+      "angle": "The audacious true story of Victor Lustig, the con artist who convinced scrap metal dealers that the landmark was for sale."
+    },
+    {
+      "title": "The Great Molasses Flood: A Sticky Tragedy in Boston",
+      "angle": "Chronicles the bizarre 1919 disaster where a massive tank collapse sent a wave of syrup rushing through city streets."
+    },
+    {
+      "title": "The Lost City of Z: The Obsession That Consumed an Explorer",
+      "angle": "Tells the story of Percy Fawcett’s final, fateful journey into the Amazon rainforest to find a legendary civilization."
+    },
+    {
+      "title": "The Christmas Truce: When Soldiers Stopped the War to Play",
+      "angle": "Focuses on the spontaneous 1914 moment when opposing forces emerged from trenches to share songs and football matches."
+    },
+    {
+      "title": "The Sultan’s Clockmaker: The Genius of Al-Jazari",
+      "angle": "Profiles the 12th-century polymath whose intricate designs for automated machines laid the groundwork for modern robotics."
+    },
+    {
+      "title": "The Year Without a Summer: The Volcanic Winter of 1816",
+      "angle": "Explains how a massive volcanic eruption in Indonesia caused worldwide climate chaos, crop failure, and the writing of Frankenstein."
+    },
+    {
+      "title": "The Unsinkable Violet Jessop: Surviving Three Titanic-Class Disasters",
+      "angle": "The remarkable life of a ship stewardess who survived the sinkings of the Titanic, the Britannic, and the collision of the Olympic."
+    },
+    {
+      "title": "The Library of Ashurbanipal: Saving Knowledge from Ancient Ruins",
+      "angle": "The story of the first systematically organized library in history, unearthed in Iraq, which preserved the Epic of Gilgamesh."
+    },
+    {
+      "title": "The Dancing Plague of 1518: When Strasbourg Couldn't Stop Moving",
+      "angle": "Hundreds of citizens were gripped by an inexplicable mania, dancing for days on end, reflecting the intense stress and superstition of the medieval world."
+    },
+    {
+      "title": "The Kingdom of Benin: How West African Bronze Art Shocked Europe",
+      "angle": "The intricate, sophisticated brass plaques from the 16th century dismantled European colonial myths about African artistic and technological development."
+    },
+    {
+      "title": "The Race to Find the Source of the Nile",
+      "angle": "A high-stakes Victorian adventure of obsession, malaria, and bitter rivalries that defined the peak of global exploration and cartographic ambition."
+    },
+    {
+      "title": "The 1904 Olympic Marathon: A Chaos of Rat Poison and Brandy",
+      "angle": "An absurd historical sports event involving athletes running through dust storms, dodging wild dogs, and consuming toxic performance-enhancers."
+    },
+    {
+      "title": "The Amber Room: The World's Greatest Missing Treasure",
+      "angle": "A priceless chamber of gilded amber panels presented to Peter the Great, which vanished during World War II, sparking decades of amateur treasure hunting."
+    },
+    {
+      "title": "The Night the Sun Disappeared: The 1919 Solar Eclipse Expedition",
+      "angle": "Arthur Eddington traveled to an island off Africa to photograph a total eclipse, successfully proving Einstein's theory of general relativity."
+    },
+    {
+      "title": "The Forgotten Library of the Mayan Codices",
+      "angle": "A tragic story of how a single Spanish missionary’s zeal led to the destruction of centuries of indigenous scientific and historical knowledge."
+    },
+    {
+      "title": "The Balloonists of the American Civil War",
+      "angle": "The ingenious, high-altitude surveillance strategy that utilized hydrogen balloons to change the course of military intelligence and battle tactics."
+    },
+    {
+      "title": "How Public Libraries Began",
+      "angle": "From subscription rooms to free shelves for everyone: the long road to the modern library."
+    },
+    {
+      "title": "The First Weather Forecasts",
+      "angle": "Before satellites, a storm in the Atlantic could arrive with no warning. Then came the telegraph."
+    },
+    {
+      "title": "Why Weeks Have Seven Days",
+      "angle": "How an ancient rhythm of rest and work travelled across calendars and empires."
+    },
+    {
+      "title": "The Rosetta Stone and the Race to Decode Hieroglyphs",
+      "angle": "A slab of rock, three scripts, and the brilliant breakthrough that unlocked ancient Egypt."
+    }
+  ],
+  "philosophy": [
+    {
+      "title": "Diogenes and the Lantern: Searching for an Honest Human",
+      "angle": "The story of the Greek philosopher who lived in a barrel and wandered Athens with a lamp during the day, claiming he was looking for a single honest person."
+    },
+    {
+      "title": "The Infinite Library: Borges and the Universe of All Books",
+      "angle": "An exploration of the mathematical and philosophical impossibility of a library containing every possible combination of letters, and what it says about human knowledge."
+    },
+    {
+      "title": "The Voluntary Exile of Henry David Thoreau at Walden Pond",
+      "angle": "A look at the experiment of living in solitude to strip away the non-essential parts of life and discover what truly sustains human existence."
+    },
+    {
+      "title": "The Trolley Problem: Why Our Intuitions About Justice Clash",
+      "angle": "A famous thought experiment that forces people to choose between saving many lives at the cost of one, highlighting the divide between logic and empathy."
+    },
+    {
+      "title": "Epicurus and the Garden: Is Happiness Just the Absence of Pain?",
+      "angle": "An introduction to the philosophy of Epicurus, who argued that true peace is found in simple friendships, basic food, and avoiding mental anxiety."
+    },
+    {
+      "title": "The Veil of Ignorance: A Fair Way to Design Society",
+      "angle": "John Rawls’ thought experiment where you design a world without knowing who you will be in it, testing our innate sense of fairness."
+    },
+    {
+      "title": "Marcus Aurelius: A Roman Emperor’s Private Notes on Stoicism",
+      "angle": "The story of how the most powerful man in the world wrote a private diary to keep himself humble and grounded in turbulent times."
+    },
+    {
+      "title": "The Chinese Room: Can a Machine Ever Really Understand Anything?",
+      "angle": "John Searle’s clever argument that following instructions is not the same as having a mind, challenging our assumptions about the nature of intelligence."
+    },
+    {
+      "title": "The Myth of Sisyphus: Finding Meaning in Endless Repetition",
+      "angle": "Albert Camus’ meditation on a man cursed to roll a boulder up a hill forever, and why he argued that we must imagine him happy."
+    },
+    {
+      "title": "Plato’s Cave: Why Our Senses Might Deceive Us About Reality",
+      "angle": "The classic allegory of prisoners watching shadows on a wall, which serves as a timeless metaphor for the limits of our perception."
+    },
+    {
+      "title": "The Prisoner’s Dilemma: Why Cooperation Is Often Rational",
+      "angle": "A fascinating game theory scenario that explains why two people might not work together even when it is in their best interest to do so."
+    },
+    {
+      "title": "Hypatia of Alexandria: The Martyr for Logic in a Changing World",
+      "angle": "The life and death of the brilliant mathematician and philosopher whose commitment to reason made her a target in a volatile political climate."
+    },
+    {
+      "title": "The Paradox of Choice: Why Having Fewer Options Makes Us Happier",
+      "angle": "An examination of the idea that infinite freedom can lead to paralysis and regret, rather than the satisfaction we expect."
+    },
+    {
+      "title": "The Ethics of the Gift: Why Giving Without Return Matters",
+      "angle": "A look at the ancient anthropological concept of the 'potlatch' and how unconditional giving binds communities together more than commerce."
+    },
+    {
+      "title": "William James and the Will to Believe in the Unseen",
+      "angle": "The story of how a pragmatic psychologist argued that sometimes we must believe in something before we can prove it is true."
+    },
+    {
+      "title": "The Clock of the Long Now: Designing for 10,000 Years",
+      "angle": "A giant clock in a Texas mountain asks a deep question: what does it mean to think beyond our own lifetime?"
+    },
+    {
+      "title": "The Man Who Bought the Moon: Dennis Hope’s Loophole in International Law",
+      "angle": "Using a loophole in a 1967 treaty, a man claimed ownership of the Moon, sparking a debate on whether any individual or nation has the right to possess celestial bodies."
+    },
+    {
+      "title": "The Ethics of the Placebo: When the Mind Heals the Body",
+      "angle": "Medical science uses the placebo effect to test drugs, but it reveals a deeper philosophical truth: our expectations of reality can physically alter the state of our own biology."
+    },
+    {
+      "title": "The Ship That Was Rebuilt Forever",
+      "angle": "Theseus' paradox, and what a very old thought experiment still teaches us about identity and change."
+    },
+    {
+      "title": "The Paradox of Tolerance",
+      "angle": "Karl Popper's famous argument about free speech, and why open societies cannot stay open by staying silent."
+    },
+    {
+      "title": "Why Stoics Practised Imagining the Worst",
+      "angle": "An ancient Roman exercise in calm: how premeditating loss can sharpen gratitude and courage."
+    },
+    {
+      "title": "The Experience Machine: Would You Plug In?",
+      "angle": "Robert Nozick's thought experiment asks whether a perfectly happy virtual life is really as good as the real thing."
+    },
+    {
+      "title": "Descartes' Evil Demon: Could Your Whole World Be a Trick?",
+      "angle": "A radical doubt that led to one of philosophy's simplest and strongest ideas: I think, therefore I am."
+    },
+    {
+      "title": "The Problem of Evil: Why Do Bad Things Happen?",
+      "angle": "An ancient puzzle about suffering, power, and goodness that still keeps thinkers awake."
+    },
+    {
+      "title": "Sartre and the Burden of Being Free",
+      "angle": "Being free, Sartre argued, is not just a gift. It is a responsibility we cannot escape."
+    },
+    {
+      "title": "The Sorites Paradox: When Does a Pile Stop Being a Pile?",
+      "angle": "Remove one grain of sand at a time. At what exact point does the pile disappear?"
+    },
+    {
+      "title": "The Liar Paradox: This Sentence Is False",
+      "angle": "A tiny sentence that breaks logic, and the long search for a way around it."
+    },
+    {
+      "title": "How Do You Know Other Minds Are Real?",
+      "angle": "You can only see other people from the outside. Philosophy's 'problem of other minds' asks what that means."
+    },
+    {
+      "title": "The Gettier Problem: When True Belief Is Not Knowledge",
+      "angle": "A lucky guess can be true and believed, yet still not count as knowing. A short paper in 1963 changed epistemology."
+    },
+    {
+      "title": "Confucius and the Ethics of Everyday Manners",
+      "angle": "How small rituals of respect, at the table and in the family, became a deep philosophy of how to live."
+    }
+  ],
+  "psychology": [
+    {
+      "title": "The 1970s Stanford Marshmallow Test and the Myth of Delayed Gratification",
+      "angle": "Explore how this famous experiment on child impulse control is more about a child's trust in their environment than their raw willpower."
+    },
+    {
+      "title": "The Curious Case of Patient H.M. and the Anatomy of Memory",
+      "angle": "After a surgery removed his hippocampus, Henry Molaison could no longer form new memories, inadvertently teaching the world how our brains store history."
+    },
+    {
+      "title": "Why Humans See Faces in Toast: The Evolutionary Magic of Pareidolia",
+      "angle": "Our brains are wired to prioritize finding faces in static shapes, a survival mechanism that occasionally makes us see people in inanimate objects."
+    },
+    {
+      "title": "The Bystander Effect: Why Doing Nothing Becomes a Crowd Behavior",
+      "angle": "An investigation into the psychological phenomenon where the presence of others inhibits individual action, inspired by the tragic case of Kitty Genovese."
+    },
+    {
+      "title": "The Misinformation Effect: How Memory Rewrites the Past",
+      "angle": "Small details in a question can reshape what we remember. A look at Elizabeth Loftus's famous memory studies."
+    },
+    {
+      "title": "The Dunning-Kruger Effect: Why Incompetence Often Feels Like Expertise",
+      "angle": "A breakdown of the cognitive bias where people with low ability at a task overestimate their competence because they lack the knowledge to recognize their errors."
+    },
+    {
+      "title": "The Phantom Limb Phenomenon and the Brain's Internal Map",
+      "angle": "Explore how amputees continue to 'feel' missing limbs, revealing that the brain maintains a vivid, persistent body schema even without physical input."
+    },
+    {
+      "title": "The Architecture of Flow: How Extreme Athletes Achieve Total Focus",
+      "angle": "Mihaly Csikszentmihalyi’s research into the 'flow state' explains why we lose track of time when we are deeply engaged in challenging, meaningful tasks."
+    },
+    {
+      "title": "The Milgram Experiment: A Dark Look at Authority and Obedience",
+      "angle": "A chilling exploration of an experiment that revealed how ordinary people are capable of inflicting pain if directed by a perceived authority figure."
+    },
+    {
+      "title": "The Stroop Effect: Why Your Brain Struggles to Process Color and Text",
+      "angle": "This simple psychological test reveals the conflict in our brain when we try to name the color of the ink used to write a different color word."
+    },
+    {
+      "title": "The Enduring Mystery of Synesthesia: When Numbers Have Colors",
+      "angle": "A dive into the sensory condition where brains cross-wire inputs, causing people to taste words, see sounds, or perceive days of the week as distinct personalities."
+    },
+    {
+      "title": "The Endowment Effect: Why We Overvalue What We Already Own",
+      "angle": "An look at the irrational bias that makes people demand more money to sell an object they own than they would pay to buy it from someone else."
+    },
+    {
+      "title": "The Spotlight Effect: Why You Feel Like Everyone Is Watching You",
+      "angle": "Psychological research shows we consistently overestimate how much others notice our appearance or small mistakes, revealing the self-centered nature of our social anxiety."
+    },
+    {
+      "title": "The Pygmalion Effect: How Expectations Shape Academic Performance",
+      "angle": "The discovery that teachers who are told certain students have high potential end up seeing those students succeed, regardless of their actual initial ability."
+    },
+    {
+      "title": "The Psychology of Rituals: How Repetition Calms the Human Brain",
+      "angle": "From sports superstitions to tea ceremonies, explore how structured, repetitive actions serve to reduce anxiety and provide a sense of control in chaotic environments."
+    },
+    {
+      "title": "The Cotard Delusion: The Rare Condition of Believing You Are Dead",
+      "angle": "A look at the neurological condition where patients insist they have passed away, revealing how the brain constructs our sense of existence."
+    },
+    {
+      "title": "The 1920s Experiment That Taught an Infant to Fear Furry Objects",
+      "angle": "A chilling exploration of the Little Albert experiment and the ethical boundaries of behaviorism in early psychological research."
+    },
+    {
+      "title": "The Upside-Down Glasses: How George Stratton Rewired His Own Vision",
+      "angle": "In 1897, a psychologist wore inverting lenses for eight days to prove the brain can physically adapt its interpretation of the visual world."
+    },
+    {
+      "title": "The Peak-End Rule: Why We Only Remember the Best and Last",
+      "angle": "How Nobel winner Daniel Kahneman discovered that our memory ignores the length of an experience in favor of its most intense moments and its conclusion."
+    },
+    {
+      "title": "The Mystery of Savant Syndrome",
+      "angle": "Rare cases where a person with serious challenges shows extraordinary skill in music, numbers, or memory."
+    },
+    {
+      "title": "The Berkeley Square Poltergeist and the Psychology of Mass Hysteria",
+      "angle": "How an urban legend about a 'haunted' house in London illustrates the contagious power of belief and group social tension."
+    },
+    {
+      "title": "Why Time Seems to Slow Down in Danger",
+      "angle": "A falling cup, a sudden skid: why a scary moment stretches out, and whether the brain really speeds up."
+    },
+    {
+      "title": "The Gambler’s Fallacy: Why We Believe Luck Is Due for a Change",
+      "angle": "A look at the mathematical bias that makes humans expect a 'fair' distribution of outcomes, explaining why casinos thrive on basic mental errors."
+    },
+    {
+      "title": "Why Twins Sometimes Invent Their Own Language",
+      "angle": "The private words of twins, and what they reveal about how children learn to speak."
+    },
+    {
+      "title": "The Solitary Confinement of Explorers in Antarctica’s Dark Winter",
+      "angle": "How researchers study the shrinking of the hippocampus in isolated polar explorers to understand the long-term effects of extreme social deprivation."
+    },
+    {
+      "title": "The Von Restorff Effect: Why Our Brains Favor the Odd One Out",
+      "angle": "A breakdown of why a single distinct item in a list is remembered better than a group of similar ones, and how advertisers use this to influence us."
+    },
+    {
+      "title": "The Fresh Start Effect: Why Mondays Feel Like New Beginnings",
+      "angle": "New years, birthdays, Mondays: why a fresh calendar page makes it easier to change a habit."
+    },
+    {
+      "title": "The 1960s In-Group/Out-Group Conflict at Robbers Cave State Park",
+      "angle": "Muzafer Sherif’s study on how easily boys formed intense prejudices against each other, highlighting the fragility of social harmony."
+    },
+    {
+      "title": "The Capgras Delusion: Why People Believe Their Loved Ones Are Imposters",
+      "angle": "A fascinating dive into a specific brain disconnect where a patient recognizes a face but loses the emotional connection, leading to a logical yet incorrect conclusion."
+    },
+    {
+      "title": "The Meaning of Our Musical Earworms: Why Songs Get Stuck in Our Heads",
+      "angle": "An exploration of Involuntary Musical Imagery (INMI) and why our brains keep playing 'loops' of songs even when we want them to stop."
+    },
+    {
+      "title": "Why Time Feels Faster as You Age",
+      "angle": "Novelty, memory, and attention: why a childhood summer seems endless and adult years blur together."
+    },
+    {
+      "title": "The Curious Magic of the Zeigarnik Effect",
+      "angle": "Why unfinished tasks stay in your head, and how a small psychological discovery explains the itch of a cliffhanger."
+    }
+  ],
+  "space": [
+    {
+      "title": "Rogue Planets: Worlds Adrift Without a Star",
+      "angle": "Imagine a planet wandering through space with no sun. Astronomers think they are more common than we once believed."
+    },
+    {
+      "title": "The Great Silence: Why We Haven't Found Alien Civilizations Yet",
+      "angle": "An investigation into the Fermi Paradox, which asks why, if the universe is so vast and old, we see no signs of intelligent life across the cosmos."
+    },
+    {
+      "title": "The Space Elevator: Can We Build A Bridge To Orbit?",
+      "angle": "Examine the radical engineering concept of a tethered cable stretching from Earth to orbit, and why the material science required is finally becoming possible."
+    },
+    {
+      "title": "The Deadly Beauty of Diamond Rain on Neptune",
+      "angle": "Deep inside icy giant planets like Neptune, extreme pressure and heat turn carbon into falling diamonds, creating a sparkling, surreal weather system unlike anything on Earth."
+    },
+    {
+      "title": "The Violent Birth of Our Moon: The Theia Impact",
+      "angle": "Learn about the colossal collision 4.5 billion years ago when a Mars-sized object slammed into Earth, vaporizing its crust and creating the Moon from the debris."
+    },
+    {
+      "title": "The Strange Physics of Time Dilation Near Black Holes",
+      "angle": "Discover how gravity acts like a physical brake on time itself, meaning an hour spent near a black hole could equal decades back on Earth."
+    },
+    {
+      "title": "The Sun's Ancient Cycles: How Solar Storms Affect Our Technology",
+      "angle": "A look at the Carrington Event of 1859 and the modern threat of massive solar flares that could potentially fry our satellite networks and power grids."
+    },
+    {
+      "title": "Terraforming Mars: The Long Dream of a Second Home",
+      "angle": "Explore the scientific theories—and immense ethical challenges—of warming a dead planet to create a breathable atmosphere for future human generations."
+    },
+    {
+      "title": "The Galactic Graveyard: Where Dead Stars Go To Fade",
+      "angle": "An introduction to white dwarfs, neutron stars, and black holes—the final, exotic states of matter that emerge after massive stars collapse under their own weight."
+    },
+    {
+      "title": "The Search for Liquid Water Beneath the Ice of Europa",
+      "angle": "Focus on Jupiter’s moon Europa, a place where a hidden, salty ocean beneath miles of ice might harbor the building blocks for life as we know it."
+    },
+    {
+      "title": "The Forgotten Women Who First Calculated the Stars",
+      "angle": "The story of the 'Harvard Computers,' a group of women in the early 20th century whose painstaking work classifying star light changed our understanding of the universe."
+    },
+    {
+      "title": "The Golden Record: A Message for Future Civilizations",
+      "angle": "Explore the Voyager spacecraft's curated collection of human music, sounds, and images intended for potential extraterrestrial discovery, reflecting our attempt to define humanity for the cosmos."
+    },
+    {
+      "title": "Fast Radio Bursts: The Universe's Brightest Flashes",
+      "angle": "For milliseconds, a distant source blazes brighter than millions of suns. Then it vanishes."
+    },
+    {
+      "title": "The Lopsided World: Why Mercury Is Shrinking",
+      "angle": "Discuss the discovery that Mercury is physically contracting as its core cools, creating massive ridges and cliffs that reveal the planet’s violent history."
+    },
+    {
+      "title": "A Day on Titan: Walking Through Methane Rain",
+      "angle": "Examine the surreal environment of Saturn’s largest moon, where thick orange fog, frozen water mountains, and liquid hydrocarbon lakes challenge our definition of a habitable world."
+    },
+    {
+      "title": "The Great Attractor: The Mysterious Gravity Well Pulling Galaxies",
+      "angle": "Explain the massive, hidden gravitational anomaly in deep space that is pulling our Milky Way and thousands of other galaxies toward an invisible destination."
+    },
+    {
+      "title": "The First Space Spacewalk: Alexei Leonov’s Near-Fatal Struggle",
+      "angle": "A vivid account of the 1965 mission where a pressurized suit nearly cost a cosmonaut his life, highlighting the raw danger of early exploration."
+    },
+    {
+      "title": "The Kuiper Belt’s Rogue Worlds: Beyond Pluto’s Edge",
+      "angle": "Explore the icy remnants of the early solar system and the discovery of exotic, distant objects that orbit in the darkness far beyond the known planets."
+    },
+    {
+      "title": "The Cosmic Scale: How We Weigh a Galaxy",
+      "angle": "Detail the ingenious mathematical and observational methods astronomers use to calculate the mass of invisible dark matter that holds galaxies together."
+    },
+    {
+      "title": "The Tunguska Event: When a Space Rock Flattened a Forest",
+      "angle": "Recount the 1908 mystery in Siberia where a massive explosion leveled millions of trees without leaving a visible crater, sparking decades of scientific investigation."
+    },
+    {
+      "title": "Star-Struck: How Ancient Sailors Used Constellations for Survival",
+      "angle": "Investigate the cross-cultural history of celestial navigation and how specific star patterns became essential tools for early explorers traversing the oceans."
+    },
+    {
+      "title": "The Olympus Mons: Climbing the Solar System’s Tallest Volcano",
+      "angle": "A deep dive into the sheer scale of the massive Martian volcano that stands three times taller than Mount Everest, revealing a planet with a tectonic past."
+    },
+    {
+      "title": "The Space Junk Dilemma: The Growing Traffic Jam in Orbit",
+      "angle": "An look at the accumulation of dead satellites and fragments orbiting Earth and the innovative engineering challenges of cleaning up our orbital neighborhood."
+    },
+    {
+      "title": "The Pulsar’s Clock: The Universe’s Most Accurate Metronomes",
+      "angle": "Describe how rapidly rotating neutron stars emit beams of radiation with such perfect regularity that they serve as the ultimate natural timepieces for physics experiments."
+    },
+    {
+      "title": "The Perseid Meteor Shower: Earth’s Yearly Run-in With Comet Dust",
+      "angle": "Explain the mechanics behind this predictable light show, where Earth passes through the ancient, dusty trail left behind by Comet Swift-Tuttle."
+    },
+    {
+      "title": "The Greenhouse Nightmare: Why Venus Became A Hellscape",
+      "angle": "Contrast Earth and Venus to show how a runaway greenhouse effect transformed a potentially habitable twin into a lead-melting, high-pressure desert."
+    },
+    {
+      "title": "Tabby's Star: The Star That Keeps Dimming",
+      "angle": "Its strange dips in brightness once made people wonder about giant alien structures. The real answer is still fascinating."
+    },
+    {
+      "title": "The Cosmonaut Who Was Left Behind: Vladimir Komarov’s Tragic Final Mission",
+      "angle": "A deeply human look at the Soyuz 1 disaster, focusing on the pilot’s dignity and courage during a doomed reentry. It serves as a reminder of the raw, dangerous reality behind the political space race."
+    },
+    {
+      "title": "Gravity’s Tides: How Earth’s Moon Is Slowly Escaping Us",
+      "angle": "The Moon is drifting away from Earth at a rate of 3.8 centimeters per year. This topic explores the long-term impact on our planet’s rotation and the eventual day when Earth loses its constant companion."
+    },
+    {
+      "title": "Why Mars Is Red",
+      "angle": "Rust, ancient water, and the dusty iron minerals that gave the Red Planet its colour."
+    },
+    {
+      "title": "The Spacecraft That Took the Pale Blue Dot",
+      "angle": "Voyager 1's famous last look back at Earth, and how a tiny camera changed how we see ourselves."
+    }
+  ]
+}
